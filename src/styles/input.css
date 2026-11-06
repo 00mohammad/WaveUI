@@ -8,10 +8,6 @@
   --color-text: #d9d9d9;
 }
 
-body {
-  font-family: "Manrope";
-}
-
 /* ===== Journey ===== */
 
 .journey-divider {
@@ -102,12 +98,12 @@ body {
   height: auto;
 }
 
-.swiper img {
+.destinationsSwiper img {
   width: 100%;
   display: block;
 }
 
-.swiper-slide img {
+.destinationsSwiper .swiper-slide img {
   width: 320px;
   height: 180px;
 }

@@ -4,9 +4,13 @@
   "description": "A modern UI project with Tailwind CSS v4",
   "type": "module",
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch",
-    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --minify",
-    "preview": "python -m http.server 8000 --directory dist"
+    "dev": "vite",
+    "build": "npm run clean && vite build",
+    "preview": "vite preview",
+    "clean": "node scripts/clean-dist.js",
+    "lint": "eslint src/js",
+    "format": "prettier --write \"src/js/**/*.js\" \"src/styles/**/*.css\" \"scripts/**/*.js\" \"*.js\" package.json README.md \"docs/**/*.md\"",
+    "format:check": "prettier --check \"src/js/**/*.js\" \"src/styles/**/*.css\" \"scripts/**/*.js\" \"*.js\" package.json README.md \"docs/**/*.md\""
   },
   "keywords": [
     "tailwind",
@@ -16,9 +20,18 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.1",
-    "postcss": "^8.5.15",
-    "postcss-cli": "^11.0.1",
-    "tailwindcss": "^4.3.1"
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.1",
+    "eslint": "^10.14.0",
+    "globals": "^16.0.0",
+    "prettier": "^3.0.0",
+    "tailwindcss": "^4.3.1",
+    "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "swiper": "^14.4.0"
+  },
+  "overrides": {
+    "minimatch": "^11.0.5"
   }
 }
