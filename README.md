@@ -2,7 +2,7 @@
 
 A modern, responsive travel website interface inspired by the Oceanica design.
 
-Built with **HTML5, Tailwind CSS v4, Vanilla JavaScript, Vite, and Swiper**, WaveUI focuses on responsive layouts, reusable JavaScript modules, and a clean frontend architecture.
+Built with **React, Tailwind CSS v4, Vite, and Swiper**, WaveUI focuses on responsive layouts, reusable components, and a clean frontend architecture.
 
 <p align="center">
   <a href="https://00mohammad.github.io/WaveUI/">
@@ -20,15 +20,15 @@ Built with **HTML5, Tailwind CSS v4, Vanilla JavaScript, Vite, and Swiper**, Wav
 
 WaveUI is a frontend implementation of a travel-focused website featuring a visually rich interface and responsive layouts across desktop, tablet, and mobile devices.
 
-The project combines Tailwind CSS v4 with custom styles and modular Vanilla JavaScript to maintain a clear separation between presentation and interactive functionality.
+The project combines Tailwind CSS v4 with custom styles and a component-based React architecture to keep each section of the page isolated, reusable, and easy to maintain.
 
 ### Highlights
 
 - Responsive layouts for desktop, tablet, and mobile.
 - Modern styling with Tailwind CSS v4.
-- Modular JavaScript using ES modules.
-- Interactive navigation and destination modal.
-- Responsive content sliders powered by Swiper.
+- Component-based UI built with React.
+- Interactive navigation and destination modal managed with React state.
+- Responsive content sliders powered by Swiper's React components.
 - Vite-based development and production build workflow.
 - ESLint and Prettier for code quality and consistency.
 - GitHub Pages-compatible production asset paths.
@@ -37,11 +37,10 @@ The project combines Tailwind CSS v4 with custom styles and modular Vanilla Java
 
 | Technology | Purpose |
 | --- | --- |
-| HTML5 | Semantic page structure |
+| React | Component-based UI and state management |
 | Tailwind CSS v4 | Utility-first styling |
-| Vanilla JavaScript | Interactive functionality |
+| Swiper (`swiper/react`) | Responsive sliders |
 | Vite | Development server and build tooling |
-| Swiper | Responsive sliders |
 | ESLint | JavaScript linting |
 | Prettier | Code formatting |
 
@@ -115,7 +114,7 @@ The Vite configuration uses a relative base path to support deployment to GitHub
 
 ## Architecture
 
-The project follows a modular structure that separates application logic, assets, styles, and development tooling.
+The project follows a component-based structure that separates UI components, assets, styles, and development tooling.
 
 ```text
 WaveUI/
@@ -128,11 +127,16 @@ WaveUI/
 │   │   ├── icons/
 │   │   └── images/
 │   ├── js/
-│   │   ├── features/
-│   │   │   ├── destination-modal.js
-│   │   │   ├── navigation.js
-│   │   │   └── sliders.js
-│   │   └── main.js
+│   │   ├── components/
+│   │   │   ├── Destinations.jsx
+│   │   │   ├── DestinationModal.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Hero.jsx
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Slider.jsx
+│   │   │   └── Testimonials.jsx
+│   │   ├── App.jsx
+│   │   └── main.jsx
 │   ├── screenshots/
 │   └── styles/
 │       └── input.css
@@ -144,7 +148,7 @@ WaveUI/
 └── vite.config.js
 ```
 
-For a detailed explanation of the architecture and module responsibilities, see [Architecture Documentation](./docs/architecture.md).
+For a detailed explanation of the architecture and component responsibilities, see [Architecture Documentation](./docs/architecture.md).
 
 ## Screenshots
 
